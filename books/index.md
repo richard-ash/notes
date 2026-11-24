@@ -23,6 +23,7 @@
 - [[books/catalog/the-invisible-bridge/index|The Invisible Bridge: The Fall of Nixon and the Rise of Reagan]]
 - [[books/catalog/only-yesterday/index|Only Yesterday: An Informal History of the 1920s]]
 - [[books/catalog/making-the-presidency/index|Making the Presidency: John Adams and the Precedents That Forged the Republic]]
+- [[books/catalog/season-of-the-witch/index|Season of the Witch: Enchantment, Terror and Deliverance in the City of Love]]
 ## Memoir & Biography
 - [[books/catalog/papillon/index|Papillon]]
 ## Science Fiction
