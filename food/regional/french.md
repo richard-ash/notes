@@ -1,5 +1,8 @@
 
 ## French
+- ### [Gâteau aux Pommes](https://en.wikipedia.org/wiki/Apple_cake)
+	- ###### Recipes
+		- [RecipeTin Eats | French Apple Cake](https://www.recipetineats.com/french-apple-cake-recipe/)
 - ### [Pain d'Épices](https://en.wikipedia.org/wiki/Pain_d%27%C3%A9pices)
 	- ###### Recipes
 		- [Pardon Your French | Classic French Spiced Bread (Pain d’Épices)](https://www.pardonyourfrench.com/classic-french-spiced-bread-pain-depices/)
