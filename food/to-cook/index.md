@@ -14,6 +14,7 @@
 - [Cong Chao Lajiao · Scallion Pepper Stir-Fry](https://thewoksoflife.com/scallion-pepper-stir-fry/) #protein/vegan #course/side
 - [Hot and Sour Cabbage Salad](https://www.chinasichuanfood.com/hot-and-sour-cabbage-salad/) #protein/vegan #course/salad
 - [Plum Sauce Pork](https://www.chinasichuanfood.com/plum-sauce-pork/) #protein/pork #course/main
+- [Simmered Tofu with Peppers](https://www.chinasichuanfood.com/simmered-tofu-with-peppers/) #protein/vegan #course/main
 
 ### Hunan
 - [Stir-fried Pressed Tofu with Peppers and Black Beans](https://thewoksoflife.com/stir-fried-pressed-tofu-peppers-black-beans/) #protein/vegan #course/main
@@ -23,6 +24,7 @@
 - [Mala Wuhuarou · Mala Pork Belly](https://www.chinasichuanfood.com/spicy-pork-belly-stir-fry-mala-pork-belly/) #protein/pork #course/main
 - [Mapo Doufu · Mapo Tofu](https://www.chinasichuanfood.com/mapo-tofu-recipe/) #protein/beef #course/main
 - [Simmered Mushroom with Pork Belly](https://www.chinasichuanfood.com/simmered-mushroom-with-pork-belly/) #protein/pork #course/side
+- [Steamed Sichuan Peppercorn Ribs](https://www.chinasichuanfood.com/steamed-sichuan-peppercorn-ribs/) #protein/pork #course/main
 
 ### Taiwanese
 - [Si Shen Tang · Four Herbs Soup](https://thewoksoflife.com/four-herbs-soup-si-shen-tang/) #protein/pork #course/soup
@@ -63,3 +65,4 @@
 ## Western
 - [Chocolate Pudding Pots](https://www.recipetineats.com/chocolate-pudding-pots/) #protein/vegetarian #course/dessert
 - [Lemony Miso Cabbage](https://cooking.nytimes.com/recipes/776271001-lemony-miso-cabbage) #protein/vegetarian #course/side
+- [Restaurant Stock in 15 Minutes](https://www.youtube.com/watch?v=czNHTO0lIUI)
