@@ -2,6 +2,7 @@
 source: agent
 compiled_from:
   - agent-notes/raw/computer-science/ai/2026-11-23-pinker-will-we-all-go-together-when-we-go.md
+  - agent-notes/raw/computer-science/ai/2026-11-23-krier-where-i-agree-and-disagree-with-pinker.md
 compiled_at: 2026-12-01
 model: claude-fable-5-2
 confidence: medium
@@ -11,7 +12,7 @@ confidence: medium
 
 **AI existential risk** (X-risk) is the claim that advanced AI could kill or permanently disempower humanity. The people who hold it with high probability are called doomers, and their headline number is **p(doom)**, the probability they give to that outcome. The debate is not about whether AI can be dangerous. Both sides say it can. The debate is about what kind of danger it is: one impending catastrophe caused by a superintelligence with its own goals, or a set of separate hazards that engineers and institutions can find and reduce one at a time.
 
-The anchor source is Steven Pinker's November 2026 *Quillette* essay "Will We All Go Together When We Go?". It is the sceptic's case at full length. It is also one side of a public quarrel. Scott Alexander, a co-author of the "AI 2027" forecast, challenged Pinker on X to a paid debate. Pinker declined in an open letter. Alexander answered with a 10,000-word "Open Letter to Steven Pinker on AI". This essay is Pinker's reply. The vault does not hold Alexander's letter, so his side appears here only as Pinker quotes it. The case for the risk in its own words is in [[superintelligence]] (Tim Urban's 2015 summary of Bostrom). Everything below is Pinker's argument unless it is marked as the wiki's.
+The anchor source is Steven Pinker's November 2026 *Quillette* essay "Will We All Go Together When We Go?". It is the sceptic's case at full length. It is also one side of a public quarrel. Scott Alexander, a co-author of the "AI 2027" forecast, challenged Pinker on X to a paid debate. Pinker declined in an open letter. Alexander answered with a 10,000-word "Open Letter to Steven Pinker on AI". This essay is Pinker's reply. The vault does not hold Alexander's letter, so his side appears here only as Pinker quotes it. The case for the risk in its own words is in [[superintelligence]] (Tim Urban's 2015 summary of Bostrom). A second source is Séb Krier's reply on X, posted the day the essay appeared. Krier accepts most of Pinker's case on governance and rejects most of his case on the limits of language models. His reply has its own section below. Everything else is Pinker's argument unless it is marked as the wiki's.
 
 ## The scenarios Pinker is answering
 
@@ -107,9 +108,68 @@ He then lists hazards of believing that one is saving the world:
 
 A whole section ("Rationalist, Heal Thyself") reads Alexander's letter as a list of the fallacies the Rationality movement was founded to correct: talk of honour and humiliation, the "pilled" idiom of conversion, criticism of ideas taken as insult, appeal to authority, and dismissal of critics such as Melanie Mitchell and Gary Marcus. He closes on agreement. He accepts Alexander's offer of common cause on safety and says progress depends on institutions that correct errors (open debate, testable prediction, independent oversight, liability), not on any community's reasoning.
 
+## Krier's scorecard: agree on governance, disagree on LLMs
+
+Séb Krier answered the essay on X on 23 November 2026 with a list in three parts: agree, "kinda", and disagree. His summary: "I like his institutionalist, anti-eschatological take on AI governance and risk culture, but disagree with his more dated, Chomsky-inflected skepticism of modern LLMs." The post states positions and gives few reasons. Its value is the pattern. It shows which parts of Pinker's case a reader keeps when that reader expects AI to become very capable. (Background that the post does not state: Krier has worked on AI policy at Google DeepMind.)
+
+**Agrees (13 points).** Krier accepts almost all of the governance and sociology material:
+
+- A one-in-five to one-in-three chance of extinction is "absurd", p(doom) is "a bad measure and should be shunned from the discourse", and "superpersuasion" is "mostly bogus". Superforecasting has limits that people gloss over.
+- Liability, insurance and incident reporting are the right tools. Caps on training runs, a general slowdown and a global pause are not. Societies should respond to misbehaving automation by trial and error plus liability.
+- Compute thresholds are a bad way to regulate. As compute gets cheaper, a fixed threshold catches more and more of the market.
+- Extinction Rebellion is a better parallel for AI doomers than Alexander's 1990s techno-optimists.
+- Intelligence is not one number, even though a general factor exists in humans. Power over the world also needs institutions and physical infrastructure.
+- The X-risk community treats AI as "a mysterious endogenous force with inherent drives", and its reliance on instrumental convergence is "highly questionable".
+- AGI will arrive gradually, with no single moment, "but looking back we will know."
+- The safety community is homogeneous, with correlated beliefs and overlapping social and professional ties, and the wish to save the world creates moral hazards and blind spots. Effective Altruism has split into a health and development side and an AI-risk side.
+- The model-welfare side makes claims the evidence does not support. Krier shares Pinker's doubt about computational functionalism, his "epistemic hall of mirrors" point, and his worry about combining moral patienthood with longtermism (see [[ai-consciousness-and-moral-status]]).
+
+**"Kinda" (10 points).** Each one grants Pinker's claim and adds a limit:
+
+- *Scenario writing* is closer to fiction than non-fiction, but it remains a useful illustration "to a degree".
+- *The chain of improbabilities.* Krier also thinks doom is "highly unlikely", but Pinker's arithmetic "treats the links as statistically independent" and "it's not clear that they are."
+- *Superintelligence* is often used as a synonym for God. Krier thinks of it "more as a resource" and says one can and should still predict its features and timelines.
+- *Bottlenecks* are real and the safety community often ignores them, but better intelligence will also help remove them.
+- *Design, not evolution.* AI does not compete with people for resources. But this "doesn't fully engage with the many engineering challenges in steering/constraining models effectively."
+- *"Solving the alignment problem"* is a bad frame because it assumes one fix for a problem with many layers. But Pinker does not engage enough with failures of reinforcement-learning systems such as reward hacking, which are "surmountable but not inconsequential."
+- *Bioterrorism* deserves the focus, and the answer is mostly control of bottlenecks outside the models. But "this was a concern made salient by the xRisk community!"
+- *The history of doomerism* is a lesson, and a repeat of the panic after Chernobyl is a real risk. But past exaggeration does not mean catastrophes "should be dismissed entirely."
+- *Experts outside their field.* Technologists forecast social effects and adoption badly. They forecast the technology itself, such as capabilities, better. Krier puts himself "somewhere in between" on whether journalists should quote them.
+- *Ceilings.* Forecasting and biology have hard physical or statistical ceilings, and people extrapolate too quickly from coding and mathematics. Krier still expects fast progress in other fields.
+
+**Disagrees (7 points).** All seven are about what language models can do:
+
+- Pinker's "inherent flaws" of language and multimodal models read like "'Rs in strawberry' type critiques". Better training and engineering can overcome many of them.
+- The essay spends too long on whether models "really" reason. That question matters, but capabilities and deployment matter more in practice.
+- The 2024 result that "it is impossible to eliminate hallucination in LLMs" is "a red herring". Retrieval and verification harnesses make hallucination "a tractable engineering problem".
+- Newport's line that "Superintelligence is a fairy tale" is wrong, because superintelligence already exists in narrow domains.
+- LLMs are not just one limited design among many. They work well and "will likely keep scaling (with diminishing returns)."
+- Bengio's non-agentic "Scientist AI" is not a workable or desirable alternative. "This never made sense to me."
+- Sutskever's 2024 "there's only one internet" line ignores how much models and harnesses have improved since.
+
+**One reply in the clipping.** Tom Davidson, a researcher known for work on AI takeoff speeds, asks which claim "absurd" makes: that it is silly to put numbers on such uncertain events, or that numbers are fine and this one is too high. The clipping cuts off in the middle of his question, and the vault has no answer from Krier.
+
+### What the scorecard shows
+
+This subsection is the wiki's assessment.
+
+**Pinker's essay contains two arguments, and one does not need the other.** The first is about governance: use ordinary safety institutions, and distrust a forecast that comes from one community. The second is about capability: language models have built-in limits. Krier accepts the first and rejects the second. So the debate has at least two axes, how capable the systems will become and how risk should be governed, and a person's position on one does not fix their position on the other.
+
+**Krier's low estimate of doom rests on different supports from Pinker's.** Pinker can say that the dangerous system will not exist. Krier cannot, because he expects LLMs to keep improving and says narrow superintelligence is already here. His case has to rest on the other points he accepts: arrival is gradual, power needs institutions and infrastructure, and designed systems have no built-in drives. He then qualifies two of those himself (intelligence helps remove bottlenecks, and design does not settle the steering problem). His version is therefore more exposed to the "no chance to learn" argument in the synthesis below than Pinker's is. It also depends more on the measurements in [[ai-explosive-growth]] and [[recursive-self-improvement]], which ask how fast capability turns into effects in the physical world.
+
+**Three of his qualifications match objections this article reached from the essay alone.** They are the independence of the links in the chain, the gap between "designed" and "does what the designer intended", and the limit of the base-rate argument (synthesis points 1 to 3). A reader who is on Pinker's side of the policy question still finds these three steps weak. That is some evidence that the weakness is in the argument and not in the reader's priors.
+
+**The hallucination dispute is about the model against the system.** The impossibility result Pinker cites is about a model on its own. Krier's answer is about a model inside retrieval and checking tools (see [[agent-harness]] and [[harness-engineering]]). Both statements can be true. Krier's side of it is Pinker's own safety principle, Nadella's "the controls... must sit outside the model", applied to accuracy. Pinker's own history of LLM progress also lists harnesses among the inventions that produced the gains. On "narrow superintelligence", Naam's review in [[recursive-self-improvement]] agrees with Krier and adds a limit: the superhuman results so far are in fields where an answer can be checked.
+
+**The bioterrorism point weakens the provenance argument.** Pinker treats AI-assisted bioterrorism as the hazard that most deserves worry. Krier notes that the X-risk community is the group that made it a public concern. A community can be homogeneous and still be early on a real hazard.
+
+**Davidson's question applies to Pinker as well as to Krier.** If p(doom) cannot be measured, then "absurd" and "highly unlikely" are also estimates with no deadline or scoring rule, only without the decimal point. Pinker has the same tension: he calls such numbers moods and also cites 1 percent and 0.38 percent as checks. The consistent form of the claim is the narrower one: scored forecasts exist only for near-term, well-defined questions, and on those the numbers are low.
+
+**Provenance, once more.** Synthesis point 5 notes that several of Pinker's witnesses work at companies that gain when AI is seen as a normal product. The same caution applies here. "Capable systems, ordinary regulation" is the position that suits a frontier lab best. As with the X-risk community, this affects how much weight Krier's agreement adds. It does not affect his arguments.
+
 ## Synthesis
 
-This section is the wiki's assessment, not Pinker's.
+This section is the wiki's assessment of Pinker's essay. The assessment of Krier's reply is in the section above.
 
 **What holds up best.** The critique of p(doom) is the strongest part. A number with no deadline, no conditions and a range from 0 to 99.999999 percent cannot guide policy, and the tournament figures (0.38 and 3 percent) are the only estimates made under scoring rules. The "systems-limited, not intelligence-limited" point also has independent support in this vault. Ramez Naam's measurements in [[recursive-self-improvement]] put the self-improvement loop five to ten times below the level at which it would sustain itself. Moll and Imas in [[ai-explosive-growth]] accept a capabilities explosion and still find that physical bottlenecks keep growth far below the insiders' forecasts. Garicano's [[messy-jobs]] is the organisational version of the same limit. The policy list matches the Cowen and Imas reading in [[ai-alignment]], which prefers checks and balances between systems over a bet on aligned preferences.
 
@@ -121,9 +181,10 @@ This section is the wiki's assessment, not Pinker's.
 4. *Mechanism cuts both ways.* If one cannot extrapolate a mechanism upward from a scale, one also cannot bound it from today's failures, which Pinker grants are "becoming rarer with each generation". Rich Sutton's history in [[the-bitter-lesson]] is that general methods plus compute keep beating designed structure. Pinker's list of "qualitative inventions" and Sutton's lesson describe the same decade from two sides.
 5. *Provenance.* The sociology sections do reduce the weight of an appeal to consensus, because the experts are not independent. They do not touch the arguments. Pinker's own witnesses are also a small recurring set (Narayanan and Kapoor, Newport, Ng, LeCun, Nadella, Suleyman), and several run companies with an interest in AI being seen as a normal product.
 
-**The crux.** Both men want audits, liability and incident reporting. They differ on one premise. Normal-technology safety learns from accidents: a crash, an investigation, a rule. The X-risk claim is that the first large failure of a sufficiently capable system may leave no chance to learn. Pinker does not dispute that logic. He disputes the capability premise behind it, on the grounds that no system gets godlike power from intelligence alone. That makes the disagreement empirical: how fast capability grows, and how much the physical world slows any system down. On the evidence this vault holds, the slow and correctable world is the better-supported one for now. That is a statement about current measurements, not a proof about future systems.
+**The crux.** Both men want audits, liability and incident reporting. They differ on one premise. Normal-technology safety learns from accidents: a crash, an investigation, a rule. The X-risk claim is that the first large failure of a sufficiently capable system may leave no chance to learn. Pinker does not dispute that logic. He disputes the capability premise behind it, on the grounds that no system gets godlike power from intelligence alone. That makes the disagreement empirical: how fast capability grows, and how much the physical world slows any system down. Krier's reply shows that the two halves separate. He accepts fast capability growth and keeps the low estimate, so his case rests on the second half alone. On the evidence this vault holds, the slow and correctable world is the better-supported one for now. That is a statement about current measurements, not a proof about future systems.
 
 **One point of agreement worth noting.** Pinker and the doomers both distrust the frontier labs, for opposite reasons. The doomers think the labs are building something lethal. Pinker thinks the belief that it is lethal, and that the right people must build it first, is what lets the labs excuse ordinary carelessness. Ruxandra Teslo's report in [[ai-handover]] reaches a similar worry from a third direction.
 
 ## Sources
 - Pinker, Steven (2026). "Will We All Go Together When We Go?" *Quillette*. <https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/> — [[2026-11-23-pinker-will-we-all-go-together-when-we-go|local copy]]
+- Krier, Séb (2026). "Here's where I agree with Pinker, where I'm middling, and where I disagree." Post on X, with a reply by Tom Davidson. <https://x.com/sebkrier/status/2125588782053286283> — [[2026-11-23-krier-where-i-agree-and-disagree-with-pinker|local copy]]
