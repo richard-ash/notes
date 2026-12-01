@@ -78,6 +78,7 @@ As the supply crunch eases, current dynamics point to frontier models becoming *
 - [[ai-eats-the-world]] — Evans's parent macro deck; this essay is the economic engine under its commodity-models pillar and the mobile-networks analogy.
 - [[ai-lab-economics]] — swyx on the model-lab/agent-lab split and subscription subsidies; Shaughnessy's subsidy-unwind bear case, whose China kill-switch matches Evans's *deus ex machina*.
 - [[open-source-in-the-enterprise]] — Zhang's maturity-curve reading of when demand climbs vs. descends Evans's intelligence/cost curve (new use cases buy frontier intelligence; mature ones flip to small, fine-tuned, self-hosted open weights).
+- [[token-demand]] — the demand side: Alderson's four steps of adoption and the race between organisational change and falling prices.
 - [[prompt-caching]] — one concrete lever on the "inference efficiency improving fast" supply-side variable.
 
 ## Sources
