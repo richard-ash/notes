@@ -86,7 +86,7 @@ He treats the 2026 Hugging Face incident (described in [[ai-alignment]] and [[ex
 
 ## How the doom frame shapes safety policy
 
-- **It equates AI with LLM agents.** The hazards of "give it a goal and let it rip" agents are treated as properties of intelligence itself, so the safety problem shrinks to "alignment" and is then called unsolved. Pinker points to other designs: LeCun's objective-driven AI with hard-wired guardrails, and Yoshua Bengio's non-agentic "Scientist AI". Their existence shows that today's risks are "engineering choices, not laws of nature."
+- **It equates AI with LLM agents.** The hazards of "give it a goal and let it rip" agents are treated as properties of intelligence itself, so the safety problem shrinks to "alignment" and is then called unsolved. Pinker points to other designs: LeCun's objective-driven AI with hard-wired guardrails, and Yoshua Bengio's non-agentic "Scientist AI". Their existence shows that today's risks are "engineering choices, not laws of nature." Lanier gives this point a policy form in [[tools-not-creatures]]: a distinct review process for launching agents and swarms.
 - **It makes safety all-or-nothing.** No aeronautical engineer says "the aircraft safety problem has not been solved." Safety is a matter of degree, handled hazard by hazard.
 - **It regulates a magnitude.** California's SB 1047, which Alexander supported, applied only to the largest models. Governor Newsom's veto said the threshold should follow actual risk and that small specialised models may be as dangerous. For bioterrorism, the hazard Pinker thinks deserves the most worry, Narayanan recommends control of synthesis materials and customer checks over a pause.
 
