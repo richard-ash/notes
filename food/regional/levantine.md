@@ -20,6 +20,9 @@
 - ### [Ful medames](https://en.wikipedia.org/wiki/Ful_medames)
 	- ###### Recipes
 		- [Simply Lebanese | Foul (Ful)](https://www.simplyleb.com/recipe/foul-ful/)
+- ### Hashweh
+	- ###### Recipes
+		- [Maureen Abood | Hashweh Rice (Lebanese Pilaf with Beef and Chicken)](https://maureenabood.com/mixed-nut-rice-pilaf-lebanese-hushweh/)
 - ### [Hummus](https://en.wikipedia.org/wiki/Hummus)
 	- ###### Recipes
 		- [Maureen Abood | Hummus](https://maureenabood.com/best-homemade-hummus-recipe/)
