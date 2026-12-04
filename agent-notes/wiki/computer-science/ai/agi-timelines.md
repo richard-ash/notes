@@ -2,8 +2,9 @@
 source: agent
 compiled_from:
   - agent-notes/raw/computer-science/ai/2025-10-17-karpathy-agi-decade.md
-compiled_at: 2026-04-10
-model: claude-opus-4-6
+  - agent-notes/raw/computer-science/ai/2026-11-13-patel-avalanche-that-hit-math-ai-development.md
+compiled_at: 2026-12-04
+model: claude-fable-5-2
 confidence: medium
 ---
 
@@ -110,6 +111,16 @@ Karpathy's response: "You're presupposing some discrete jump that has no histori
 
 For context, see [[ai-and-the-future-of-work]] where Marc Andreessen takes a similar smooth-deployment view but for slightly different reasons (regulatory drag on atoms, tasks-not-jobs reallocation). Both Karpathy and Andreessen are directionally optimistic but bearish on the fast-takeoff narrative; Dwarkesh (citing [[gwern-branwen|Gwern]] and Carl Shulman) represents the regime-change camp.
 
+### Patel's later timeline (November 2026)
+
+Thirteen months after this interview Patel published his own forecast, "The avalanche that hit math is coming for AI development." It moves him well past the position he argued here. In the interview he shared Karpathy's main reservation: models cannot learn on the job. In December 2025 he still called it "super implausible" that an automated researcher would find the algorithm for AGI without "the basic learning capabilities that children have," and earlier in 2026 he put superintelligence "at least the better part of a decade" away, which is Karpathy's number. His November 2026 estimates:
+
+- **AI as good as the best human AI researchers:** median 2028, possibly 2027, with a 25% chance that it comes after 2032.
+- **AI at least as good as the best human experts in every field:** by 2030, in the median case 2028 or 2029.
+- **The year after AI research is automated:** even odds between a "spark" (three to six years of progress in one year, then a slower pace set by compute) and a software-only singularity within months.
+
+What changed his mind was mathematics. Models went from failing high-school competition problems in 2024 to a Millennium Prize problem in 2026 without long-term memory, "like watching someone cartwheel down the track and still keep pace with Usain Bolt." He now thinks months-long in-context sessions are probably enough for on-the-job learning, and that models without the ability may solve it anyway, because sample efficiency and online learning can be measured and therefore trained against. Two of Karpathy's points above get direct replies. Against "RL is terrible," Patel argues that RL on checkable tasks at ten-thousand times today's scale produces a general learner, with human evolution as the precedent. Against the march of nines, he argues that a general learner needs months of deployed experience, not decades, because copies run in parallel and read everything on the first day. The 25% tail is the part of Karpathy's view he keeps: continual learning may stay unsolved. The argument in full, and the measurements that cut against it, are in [[recursive-self-improvement]].
+
 ## ASI and the loss-of-control scenario
 
 Karpathy's concrete near-term worry is **gradual loss of understanding and control** — not a single rogue entity but "multiple competing entities that gradually become more and more autonomous. Some of them go rogue and the others fight them off. It's this hot pot of completely autonomous activity that we've delegated to."
@@ -155,6 +166,7 @@ Connects to the Eureka vision and reflects his physics training:
 
 ## Connections
 
+- [[recursive-self-improvement]] — the loop behind the intelligence-explosion disagreement: Patel's November 2026 fast-takeoff case against Naam's and Garicano and Imas's measurements
 - [[the-bitter-lesson]] — Sutton's general-methods-win thesis; Karpathy agrees in direction, disagrees on the animal framing and on the speed of payoff
 - [[ai-and-the-future-of-work]] — Andreessen's parallel bearish-on-fast-takeoff argument, framed through demographics and task-not-job reallocation
 - [[llm-knowledge-bases]] — Karpathy's personal workflow for LLM-compiled wikis; same "build ramps to knowledge" instinct as Eureka
@@ -162,3 +174,4 @@ Connects to the Eureka vision and reflects his physics training:
 ## Sources
 
 - Karpathy, A. on Dwarkesh Podcast (2025-10-17). "Andrej Karpathy — AGI is still a decade away." <https://www.dwarkesh.com/p/andrej-karpathy> — [[2025-10-17-karpathy-agi-decade|local copy]]
+- Patel, Dwarkesh (2026-11-13). "The avalanche that hit math is coming for AI development." <https://www.dwarkesh.com/p/rsi> — [[2026-11-13-patel-avalanche-that-hit-math-ai-development|local copy]]
